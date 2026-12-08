@@ -11,6 +11,7 @@
   },
   "scripts": {
     "dev": "turbo dev",
+    "dev:all": "sh scripts/dev-all.sh",
     "dev:landing": "pnpm --filter @joolkit/client dev:landing",
     "build": "turbo build",
     "format": "prettier --write .",
