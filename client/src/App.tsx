@@ -5,9 +5,11 @@ import QuickCopy from './pages/QuickCopy'
 import CoverLetter from './pages/CoverLetter'
 import AnswerBank from './pages/AnswerBank'
 import ApplicationTracker from './pages/ApplicationTracker'
+import Scanner from './pages/Scanner'
 import Settings from './pages/Settings'
 import { AccountSettings } from './components/settings/AccountSettings'
 import { BillingSettings } from './components/settings/BillingSettings'
+import { ScannerSettings } from './components/settings/ScannerSettings'
 import { UpgradeProvider } from './components/billing/UpgradeProvider'
 import LandingPage from './pages/landing/LandingPage'
 import RedirectToApp from './pages/landing/RedirectToApp'
@@ -52,6 +54,7 @@ export default function App() {
                     <Route path="/cover-letter" element={<CoverLetter />} />
                     <Route path="/answer-bank" element={<AnswerBank />} />
                     <Route path="/tracker" element={<ApplicationTracker />} />
+                    <Route path="/scanner" element={<Scanner />} />
                     <Route path="/settings" element={<Settings />}>
                       <Route
                         index
@@ -59,6 +62,7 @@ export default function App() {
                       />
                       <Route path="account" element={<AccountSettings />} />
                       <Route path="billing" element={<BillingSettings />} />
+                      <Route path="scanner" element={<ScannerSettings />} />
                     </Route>
                   </Route>
                 </Route>
