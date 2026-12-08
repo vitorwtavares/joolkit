@@ -1,4 +1,4 @@
-import 'dotenv/config'
+import './loadEnv'
 import { initSupabase } from './middleware/auth'
 import app from './app'
 
